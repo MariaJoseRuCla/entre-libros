@@ -1,0 +1,72 @@
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('libros.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.contenedor-resenas {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Monotype Corsiva', cursive;
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: brown;
+    margin-top: -1px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 2px solid brown;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid brown;
+}
+
+th {
+    background-color: brown;
+    color: beige;
+    font-weight: bold;
+}
+
+td {
+    background-color: #fff;
+}
+
+button {
+    width: auto;
+    padding: 10px 20px;
+    background-color: brown;
+    color: beige;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: darkbrown;
+}

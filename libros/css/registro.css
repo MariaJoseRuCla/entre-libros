@@ -1,0 +1,80 @@
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('libros.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.contenedor-registro {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50% );
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.contenedor-registro h1 {
+    font-family: 'Monotype Corsiva';
+    font-size: 80px;
+    margin-bottom: 20px;
+    margin-top: -1px;
+    color:brown;
+}
+
+.contenedor-registro div {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.contenedor-registro label {
+    font-size: 16px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.contenedor-registro input[type="text"], 
+.contenedor-registro input[type="password"],
+.contenedor-registro input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contenedor-registro button {
+    width: 100%;
+    padding: 8px;
+    background-color: brown;
+    color: beige;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contenedor-registro p {
+    margin-top: 15px;
+}
+
+.contenedor-registro a {
+    color: blue;
+}
+
+.error-mensaje {
+    color: black;
+    font-size: 15px;
+    margin-top: 15px;
+    padding: 0px;
+    font-family: Arial, sans-serif;
+}
